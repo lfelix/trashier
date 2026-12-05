@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trashier – Agenda da banda</title>
+<style>
+  :root {
+    --bg: #111111;
+    --card: #1c1c1c;
+    --text: #eeeeee;
+    --muted: #a0a0a0;
+    --accent: #e4572e;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    text-align: center;
+    padding: 64px 20px 40px;
+    border-bottom: 3px solid var(--accent);
+  }
+  header h1 {
+    font-size: clamp(2.8rem, 10vw, 5rem);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  header p { color: var(--muted); margin-top: 8px; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+  section { margin-bottom: 40px; }
+  h2 {
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+  .card {
+    background: var(--card);
+    border-radius: 10px;
+    padding: 20px;
+  }
+  ul.members { list-style: none; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+  ul.members li { background: var(--card); border-radius: 10px; padding: 14px 16px; }
+  ul.members strong { display: block; }
+  ul.members span { color: var(--muted); font-size: 0.95rem; }
+  .events { list-style: none; }
+  .events li {
+    display: flex; gap: 16px; align-items: baseline;
+    padding: 12px 0; border-bottom: 1px solid #2c2c2c;
+  }
+  .events li:last-child { border-bottom: none; }
+  .events .date { font-weight: 700; color: var(--accent); min-width: 64px; }
+  .calendar-wrap { position: relative; width: 100%; padding-top: 75%; border-radius: 10px; overflow: hidden; background: #fff; }
+  .calendar-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .note { color: var(--muted); font-size: 0.9rem; margin-top: 10px; }
+  a.btn {
+    display: inline-block; margin-top: 12px;
+    background: var(--accent); color: #fff; text-decoration: none;
+    padding: 12px 22px; border-radius: 8px; font-weight: 600;
+  }
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 24px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Trashier</h1>
+  <p>Rock desde 2005 · Campo Bom – RS</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>A banda</h2>
+    <div class="card">
+      <p>A Trashier nasceu em 2005 e passou por várias pausas até chegar à formação atual, em 2010. Desde então, toca nos fins de semana em eventos de amigos e em eventos contratados.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Integrantes</h2>
+    <ul class="members">
+      <li><strong>Joel Jemez Santos</strong><span>Vocal e guitarra</span></li>
+      <li><strong>Marcos</strong><span>Bateria</span></li>
+      <li><strong>Pedro</strong><span>Baixo</span></li>
+      <li><strong>Lucas</strong><span>Guitarra (participação eventual)</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Próximos compromissos</h2>
+    <div class="card">
+      <ul class="events">
+        <li><span class="date">05/12</span><span>Ensaio</span></li>
+        <li><span class="date">06/12</span><span>Show em evento particular</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Agenda completa</h2>
+    <div class="calendar-wrap">
+      <iframe src="https://calendar.google.com/calendar/embed?src=c_3a39ac236b4a89df16185362e3215363dc7de963975d053fe9b6fac200cd8418%40group.calendar.google.com&ctz=America%2FSao_Paulo&mode=AGENDA&hl=pt_BR"
+              title="Agenda da banda Trashier"></iframe>
+    </div>
+    <p class="note">A agenda é atualizada por Lucas. Ensaios, shows e reservas de equipamento aparecem aqui.</p>
+  </section>
+
+  <section>
+    <h2>Contrate a Trashier</h2>
+    <div class="card">
+      <p>Disponível para eventos, festas e casas de show, inclusive aos domingos.</p>
+      <a class="btn" href="mailto:joelj1432@SolarNyx.com?subject=Contrata%C3%A7%C3%A3o%20Trashier">Falar com o Joel</a>
+      <p class="note">joelj1432@SolarNyx.com</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>Trashier · Campo Bom – RS</footer>
+
+</body>
+</html>
